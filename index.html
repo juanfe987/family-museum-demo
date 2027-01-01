@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>ROOTS — A fictional family archive</title><link rel="stylesheet" href="styles.css"><script defer src="demo-fixture.js"></script><script defer src="app.js"></script></head>
+<body>
+<a class="skip" href="#workspace">Skip to the exhibit</a>
+<header class="masthead">
+ <a class="brand" href="#fan" aria-label="ROOTS demo home"><svg viewBox="0 0 48 48" width="43" height="43" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="22" stroke="currentColor"/><path d="M24 36V14M24 25c-6-2-10-6-12-12 8 0 12 4 12 10M24 28c6-2 10-6 12-12-8 0-12 4-12 10M24 33l-8 5M24 33l8 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>ROOTS</b><small>A FAMILY ARCHIVE</small></span></a>
+ <div class="demo-banner"><span class="demo-dot"></span> FICTIONAL SHOWCASE <span class="demo-extra">· Fictional family · illustrative geography</span></div>
+ <div class="search-wrap"><label class="sr-only" for="search">Find a fictional person</label><input id="search" type="search" placeholder="Search the family…" autocomplete="off"><div id="results" hidden role="list" aria-label="Search results"></div></div>
+ <div class="mobile-selection"><span id="mobile-selected" aria-live="polite"></span><button type="button" data-view-profile>View profile ↓</button></div>
+</header>
+<main id="workspace">
+ <section id="exhibit" aria-label="Family exhibit" tabindex="-1"></section>
+ <aside id="inspector" aria-label="Selected person"></aside>
+</main>
+<footer class="footer"><nav id="dock" aria-label="Exhibit views"></nav><span class="footer-note">ROOTS · Public demo candidate<br>Fictional family · real geographic context.</span></footer>
+<dialog id="record-dialog" aria-labelledby="record-title"><div id="record-content"></div><button class="primary dialog-close" type="button" data-close-record>Close record</button></dialog>
+<noscript>This offline fictional exhibit requires JavaScript.</noscript>
+</body></html>
